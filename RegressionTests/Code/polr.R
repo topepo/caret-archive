@@ -5,19 +5,11 @@ model <- "polr"
 
 #########################################################################
 
-orderedResponseSim <- function(n)
-{
-    ans <- SLC14_1(n)
-    ans$y <- cut(ans$y, c(-Inf, 0, 25, Inf), ordered = TRUE)
-    levels(ans$y) <- c("A", "B", "C")
-    ans
-}
-
 set.seed(2)
-training <- orderedResponseSim(100)
-testing <- orderedResponseSim(500)
+training <- twoClassSim(100, ordinal = TRUE)
+testing <- twoClassSim(500, ordinal = TRUE)
 trainX <- training[, -ncol(training)]
-trainY <- training$y
+trainY <- training$Class
 
 weight_test <- function (data, lev = NULL, model = NULL)  {
   mean(data$weights)
@@ -43,7 +35,7 @@ test_class_cv_model <- train(trainX, trainY,
                              preProc = c("center", "scale"))
 
 set.seed(849)
-test_class_cv_form <- train(y ~ ., data = training, 
+test_class_cv_form <- train(Class ~ ., data = training, 
                             method = "polr", 
                             trControl = cctrl1,
                             metric = "Kappa", 

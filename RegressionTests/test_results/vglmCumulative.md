@@ -10,17 +10,19 @@ Testing Information:
 Old:
 
  * x86_64-apple-darwin13.4.0 (64-bit)
- * R Under development (unstable) (2016-10-26 r71594)
- * `caret` (6.0-71), `VGAM` (1.0-2)
- * tested on 2016-10-31 at 06:50
+ * R version 3.3.3 (2017-03-06)
+ * `caret` (6.0-73), `VGAM` (1.0-3)
+ * tested on 2017-04-12 at 19:57. 
+ * total test time: 43.3s
 
 
 New:
 
  * x86_64-apple-darwin13.4.0 (64-bit)
- * R Under development (unstable) (2016-10-26 r71594)
- * `caret` (6.0-72), `VGAM` (1.0-2)
- * tested on 2016-10-31 at 00:16
+ * R version 3.3.3 (2017-03-06)
+ * `caret` (6.0-75), `VGAM` (1.0-3)
+ * tested on 2017-04-11 at 20:50. 
+ * total test time: 46.7s
 
 
 Results:
@@ -39,7 +41,7 @@ Model Configuration:
  * 2 tuning parameter combinations were evaluated
 
 
-Execution times: (old) 1.25s (new) 1.46s
+Execution times: (old) 1.23s (new) 1.11s
 
 Test Results:
 
@@ -59,7 +61,7 @@ Model Configuration:
  * 2 tuning parameter combinations were evaluated
 
 
-Execution times: (old) 2.24s (new) 2.4s
+Execution times: (old) 2.19s (new) 1.87s
 
 Test Results:
 
@@ -79,7 +81,7 @@ Model Configuration:
  * 2 tuning parameter combinations were evaluated
 
 
-Execution times: (old) 1.54s (new) 1.41s
+Execution times: (old) 1.32s (new) 1.14s
 
 Test Results:
 
@@ -90,7 +92,16 @@ Test Results:
 
 Object class(es): `varImp.train`
 
- * _Equal results_
+ * ***UNequal results***: differences (o-n):
+<pre>
+      low               med              high       
+ Min.   :-86.008   Min.   :-12.42   Min.   :-50.89  
+ 1st Qu.: -2.026   1st Qu.:  1.67   1st Qu.:-10.90  
+ Median : 25.448   Median : 14.15   Median : 26.25  
+ Mean   :  8.858   Mean   : 14.66   Mean   : 10.07  
+ 3rd Qu.: 32.520   3rd Qu.: 28.01   3rd Qu.: 34.66  
+ Max.   : 35.200   Max.   : 36.16   Max.   : 36.86  
+</pre>
 
 **Test Case**: `class_loo_model`
 
@@ -105,7 +116,7 @@ Model Configuration:
  * 2 tuning parameter combinations were evaluated
 
 
-Execution times: (old) 21.64s (new) 22.62s
+Execution times: (old) 18.61s (new) 21.16s
 
 Test Results:
 
@@ -125,7 +136,7 @@ Model Configuration:
  * 2 tuning parameter combinations were evaluated
 
 
-Execution times: (old) 17.89s (new) 19s
+Execution times: (old) 16.48s (new) 17.86s
 
 Test Results:
 
@@ -145,7 +156,7 @@ Model Configuration:
  * 0 tuning parameter combinations were evaluated
 
 
-Execution times: (old) 0.61s (new) 0.63s
+Execution times: (old) 0.61s (new) 0.3s
 
 Test Results:
 

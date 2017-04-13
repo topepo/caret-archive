@@ -10,17 +10,19 @@ Testing Information:
 Old:
 
  * x86_64-apple-darwin13.4.0 (64-bit)
- * R Under development (unstable) (2016-10-26 r71594)
- * `brnn` (0.6), `caret` (6.0-71), `Formula` (1.2-1)
- * tested on 2016-10-31 at 05:26
+ * R version 3.3.3 (2017-03-06)
+ * `brnn` (0.6), `caret` (6.0-73), `Formula` (1.2-1)
+ * tested on 2017-04-12 at 19:53. 
+ * total test time: 130.7s
 
 
 New:
 
  * x86_64-apple-darwin13.4.0 (64-bit)
- * R Under development (unstable) (2016-10-26 r71594)
- * `brnn` (0.6), `caret` (6.0-72), `Formula` (1.2-1)
- * tested on 2016-10-30 at 22:34
+ * R version 3.3.3 (2017-03-06)
+ * `brnn` (0.6), `caret` (6.0-75), `Formula` (1.2-1)
+ * tested on 2017-04-11 at 20:48. 
+ * total test time: 142.5s
 
 
 Results:
@@ -39,7 +41,7 @@ Model Configuration:
  * 2 tuning parameter combinations were evaluated
 
 
-Execution times: (old) 3.23s (new) 3.3s
+Execution times: (old) 2.25s (new) 2.21s
 
 Test Results:
 
@@ -59,7 +61,7 @@ Model Configuration:
  * 2 tuning parameter combinations were evaluated
 
 
-Execution times: (old) 3.78s (new) 4.01s
+Execution times: (old) 2.87s (new) 2.61s
 
 Test Results:
 
@@ -85,7 +87,7 @@ Model Configuration:
  * 2 tuning parameter combinations were evaluated
 
 
-Execution times: (old) 19.04s (new) 21.44s
+Execution times: (old) 16.84s (new) 18.36s
 
 Test Results:
 
@@ -105,7 +107,7 @@ Model Configuration:
  * 0 tuning parameter combinations were evaluated
 
 
-Execution times: (old) 1.06s (new) 1.11s
+Execution times: (old) 1.14s (new) 0.82s
 
 Test Results:
 
@@ -149,7 +151,7 @@ Model Configuration:
  * 4 tuning parameter combinations were evaluated
 
 
-Execution times: (old) 2.01m (new) 2.03m
+Execution times: (old) 1.75m (new) 1.92m
 
 Test Results:
 
